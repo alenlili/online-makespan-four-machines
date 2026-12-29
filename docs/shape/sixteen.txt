@@ -1,0 +1,5 @@
+rational endpoints checked
+4314 witness length 50 lowest late ratio 1.7328407321512471
+profiles 6912 links [11142, 8727, 40581, 28245, 13824] max lengths [3, 2, 6, 5, 2]
+least relative slack 1334137479047/4739361385521214150000 ~ 2.8150152953577254e-10
+removed first link in each chain, all five rejected
