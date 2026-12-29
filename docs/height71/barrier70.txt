@@ -1,0 +1,5 @@
+endpoint 0 D, Q, Q+1.15D 0.05723434967326526 1.4019411989204584 1.4677607010447133
+endpoint 1 D, Q, Q+1.15D 0.05774328674680368 1.4013560538095293 1.4677608335683534
+common choices 279 ordinary events 42 strict groups 17
+all 6 Z and 36 Y assignments, actual Y ['12/', '10/', '12/', '10/', '12/', '12/']
+line slope -1.1497396070221855

@@ -1,0 +1,20 @@
+basic 104 normalized 105 hits [0] unchanged specified options 50
+public 1.0 0.1392916038255489 0.1392916038255489 0.13929233528356802 0.14725710689538013 0.19527913862180987 0.8598497766248774
+variables, rows, groups, strict 273 2239 189 527
+earliest count 2 minimum 2.2485990701225226e-06
+skip count 1 minimum 0.0005802622350006517
+denyH count 1 minimum 3.6927822472553455e-08
+Z4 count 12 minimum 0.11308470879037767
+caps count 16 minimum 6.350536727717069e-07
+width Y count 8 minimum 6.276794586220334e-08
+mean actual count 4 minimum 3.5e-08
+mean alternative count 20 minimum 3.5e-08
+boxes count 72 minimum 3.5e-08
+event count 168 minimum 3.5e-08
+all strict 3.5e-08
+U gaps 0.0 5.251271426552275e-06 0.05718580913037215 1.4019447924971897
+actual 12/ 10/ 12/ 12/ positive mean gaps 8.75e-09 8.75e-09 8.75e-09 8.75e-09
+smallest mean gap in 24 8.75e-09
+segment verified 2734 weak rows, min strict 35e-9 * theta, earliest > 2.2485e-6 * theta
+zero at left [('event', 23), ('earliest', 1), ('mean alternative', 15), ('boxes', 9), ('mean actual', 4)]
+bytes 48472 sha256 3826a152cec9253e502e6697859dd99c0bc97fe6067fe75f5d8170c09a793ade

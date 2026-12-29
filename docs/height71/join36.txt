@@ -1,0 +1,6 @@
+simultaneous Z and Y choices 6 36 linked ['12/', '10/', '12/', '10/', '12/', '12/']
+exact variables 406 nonnegative rows 3351 disjunctions 280
+H only by Z path [2, 0, 2, 0, 2, 2] tight declining lines 7
+public 1.0 0.13934452023129107 0.13934452023129107 0.13934521695389224 0.1473369848796114 0.19535125487979738 0.859769978300142
+offset over m 4.4946999734055264e-08 width gap over m 5e-06
+sha256 2f58343f81155608fbf887e7b9636cb66fa79ed286f73163dea4f8cdc6550acb

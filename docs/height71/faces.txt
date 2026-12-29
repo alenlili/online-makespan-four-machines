@@ -1,0 +1,7 @@
+exact vertices [15, 11, 5] common rows 2
+route rays 11 12 11 13 12 13
+route faces 11 20 11 22 20 22
+insertion counts 28 12 6
+interior and tie checks 1512 negative checks 7
+file height_faces.json e5a50e503b44acd24375275db03ae44c878802d69646b1cd18c22cf732fddab6
+file event_faces.json 4e59f6803ba290a206ba67753077df66615a11df7e0e5821511e2f157d55ab15

@@ -1,0 +1,14 @@
+threshold 73284070 [(1, 'J2'), (0, 'L'), (2, 'M0'), (0, 'F')] 173284070
+threshold 73284071 [(1, 'J2'), (0, 'L'), (2, 'M0'), (0, 'F')] 173284071
+threshold 73284072 [(1, 'J2'), (0, 'L'), (2, 'M0'), (3, 'F0')] 100000000
+mk55e 36 4877573728789 2814788344346
+three roof boundaries
+coupled interval equality 1
+case roof 1 (2, [0, 0, 0, 0])
+case o0 0 (0, [0, 0, 0, 0])
+case o1 0 (0, [0, 0, 0, 0])
+case o3 0 (0, [0, 0, 0, 0])
+case o4 0 (0, [0, 0, 0, 0])
+case near_low 0 (0, [1, 1, 1, 1])
+case low 0 (0, [1, 1, 1, 1])
+case high 0 (0, [1, 1, 1, 1])

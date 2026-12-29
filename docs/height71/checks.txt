@@ -1,0 +1,18 @@
+python -B -S tools/src/test_farther_boxes.py
+two-box intervals 3010 empty windows 612 just above 108 reconstructed [428, 6]
+
+python -B -S tools/src/test_height_rank71.py
+height assignments 7500 third shortened 1800 ceiling reduced 7500
+
+python -B -S tools/src/test_polygon71.py
+clipped polygons 128 empty 374 two-way vertex checks 1062
+
+python -B -S -u tools/src/test_interval71.py
+symmetric common [('5550644694107041/2381457080892959', '6224777663118765924852045823567349893/2639186999728473474281967009632650107')] bands [1, 1, 1] polygons [21, 21, 21, 21, 21, 21]
+over capacity common [] bands [0, 0, 0] polygons [0, 0, 0, 0, 0, 0]
+stored observation ['0.9994188429148542', '1.0', '1.0024501592325188', '1.0024501592325188', '0.8553956079829519', '0.8610975491847201', '0.1940748252185475']
+stored common [] bands [0, 0, 1] polygons [8, 7, 8, 11, 7, 11]
+tested first lengths 29
+
+python -B -u tools/src/wave71.py 8407100 test
+distinct supports, retained 764 397

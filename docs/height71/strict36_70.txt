@@ -1,0 +1,20 @@
+public 1.0 0.1392916038255489 0.1392916038255489 0.13929233528356802 0.14725710689538013 0.19527913862180987 0.8598497766248774
+variables, rows, groups, strict 406 3351 280 779
+earliest count 2 minimum 2.2485990701225226e-06
+skip count 1 minimum 0.0005802622350006517
+denyH count 1 minimum 3.6927822472553455e-08
+Z4 count 18 minimum 0.11308470879037767
+caps count 24 minimum 6.350536727717069e-07
+width Y count 12 minimum 6.276794586220334e-08
+mean actual count 6 minimum 1e-08
+mean alternative count 30 minimum 1e-08
+boxes count 108 minimum 1e-08
+event count 252 minimum 1e-08
+all strict 1e-08
+U gaps 0.0 5.251271426552275e-06 0.05718580913037215 1.4019447924971897
+actual 12/ 10/ 12/ 10/ 12/ 12/ positive mean gaps 8.75e-09 8.75e-09 2.5e-09 2.5e-09 8.75e-09 8.75e-09
+smallest mean gap in 36 2.5e-09
+job ranks 01/live/02, gaps 0.0005215033609945634 1.4393308153545154e-05
+single model, rows with options and equalities 4160 event counts {0: 34, 2: 8}
+height at third low rank 1.0071068835202575 below both auxiliary Z2 thresholds
+conditional U4 gate, summary-compatible profile rejected, other W1 outside gate

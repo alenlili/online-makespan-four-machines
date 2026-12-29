@@ -1,0 +1,17 @@
+public 1.0 0.1392916038255489 0.1392916038255489 0.13929233528356802 0.14725710689538013 0.19527913862180987 0.8598497766248774
+variables, rows, groups, strict 140 1127 98 275
+earliest count 2 minimum 2.2485990701225226e-06
+skip count 1 minimum 0.0005802622350006517
+denyH count 1 minimum 3.6927822472553455e-08
+Z4 count 6 minimum 0.11308536156000915
+caps count 8 minimum 1.155545006723357e-06
+width Y count 4 minimum 1.2552241134232498e-06
+mean actual count 2 minimum 1e-08
+mean alternative count 10 minimum 1e-08
+boxes count 36 minimum 1e-08
+event count 84 minimum 1e-08
+all strict 1e-08
+U gaps 0.0 5.251271426552275e-06 0.05718580913037215 1.4019447924971897
+actual 12/ 10/ positive mean gaps 2.5e-09 2.5e-09
+smallest mean gap in 12 2.5e-09
+bytes 35310 sha256 36bdb130f4101a8fb66e722b94bc4cd943ea6750bf4557d364fb9f99d7c5922f

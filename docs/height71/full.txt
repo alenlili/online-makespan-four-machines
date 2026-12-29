@@ -1,0 +1,6 @@
+Y (18, 60)
+o3_none (9, 30)
+o4_none (9, 30)
+high (12, 40)
+near_high (12, 40)
+rejected 10 damaged rows, digest 62e5cfbac0ea7d92ad608839b6e70e1349663a8f415d88f23771cc401feeec01
