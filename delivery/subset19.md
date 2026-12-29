@@ -3,7 +3,7 @@
 对长度为 $`\vert I\vert `$ 的前缀取
 
 $$
-B_k(I)=\max\left\{\sum I/4,\ \operatorname{OPT}_4(\text{最大至多 }k\text{ 件})\right\},
+B_k(I)=\max\left\{\sum I/4,\ \mathrm{OPT}_4(\text{最大至多 }k\text{ 件})\right\},
  \qquad
  \sigma_k=\inf_A\sup_{I\ne\varnothing}\frac{C_A(I)}{B_k(I)} .
 $$

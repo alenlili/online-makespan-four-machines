@@ -51,7 +51,7 @@ $$
 若剩下的位置是 $`j,k`$，首答 $`i`$ 所需的共同首件区间集合为
 
 $$
-I_i=\operatorname{proj}_{t}(S_{ij}\cap S_{ik}),\qquad
+I_i=\mathrm{proj}_{t}(S_{ij}\cap S_{ik}),\qquad
  I=I_0\cap I_1\cap I_2 .
 $$
 
