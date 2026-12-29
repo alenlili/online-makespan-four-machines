@@ -1,0 +1,7 @@
+python -B tools/src/test_finite_scale.py
+auxiliary game N,K,k,states,value,leaves 2 4 2 120 1 4
+auxiliary game N,K,k,states,value,leaves 3 5 3 936 2 604
+auxiliary game N,K,k,states,value,leaves 4 4 4 4938 2 1636
+standard transitions and physical inputs 9540
+giant, tiny deferred, tiny issued, division, negative debt events 1019 1533 547 2102 1133
+exact checks passed

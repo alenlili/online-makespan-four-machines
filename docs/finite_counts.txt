@@ -1,0 +1,15 @@
+python -B -S tools/src/finite_counts.py
+k 2 length bits old/new 55 43 bits for the height exponent 46
+n 8561497087131 H 8320 *2^ 42807485435645
+k 4 length bits old/new 89 70 bits for the height exponent 73
+n 928704073025535526708 H 65792 *2^ 5572224438153213160236
+k 10 length bits old/new 192 139 bits for the height exponent 142
+k 100 length bits old/new 2110 1052 bits for the height exponent 1056
+k 1000 length bits old/new 27040 9977 bits for the height exponent 9981
+
+python -B -S tools/src/test_finite_counts.py
+permuted tuples 180535
+precision checks 162
+k,N,K 2 4 5 states 2364 244 value 2 transitions 47264 ties 22504 physical leaves 1636
+k,N,K 3 4 4 states 3721 375 value 2 transitions 59524 ties 27620 physical leaves 1636
+k,N,K 2 5 3 states 4875 447 value 5/3 transitions 58492 ties 24160 physical leaves 7084

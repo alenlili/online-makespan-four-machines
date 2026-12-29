@@ -1,0 +1,6 @@
+python -B -S tools/src/test_farther.py
+strict boundary and scaling 12
+comparisons 60480 absent 26205 attained [29931, 4344]
+
+python -B -S tools/src/test_second_offset.py
+offset interval checks 32282 empty regions 4080
