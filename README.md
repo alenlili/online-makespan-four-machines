@@ -15,11 +15,11 @@ The interval runs from approximately **1.732838545286704696** to **1.73284071**.
 
 ## Model
 
-A finite nonempty sequence of positive processing times arrives one job at a time. The horizon, future sizes, total work and offline optimum are unknown. Starting empty, the scheduler assigns each new job immediately, irrevocably and without splitting. It may remember the entire history. The cost $C_A(I)$ is the largest final machine load. The benchmark $\operatorname{OPT}_4(I)$ minimizes that cost offline using the same four machines.
+A finite nonempty sequence of positive processing times arrives one job at a time. The horizon, future sizes, total work and offline optimum are unknown. Starting empty, the scheduler assigns each new job immediately, irrevocably and without splitting. It may remember the entire history. The cost $C_A(I)$ is the largest final machine load. The benchmark $\mathrm{OPT}_4(I)$ minimizes that cost offline using the same four machines.
 
 $$
 \rho_4=\inf_{A\ \mathrm{deterministic}}\ \sup_{I}
-\frac{C_A(I)}{\operatorname{OPT}_4(I)}.
+\frac{C_A(I)}{\mathrm{OPT}_4(I)}.
 $$
 
 There is no additive term. Every prefix can be the final input. Positive integer, rational and real domains give the same optimal value. An optimal abstract rule exists by [compactness](delivery/model.md). Whether it attains its supremum on a finite input is a different question.
